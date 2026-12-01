@@ -1,9 +1,9 @@
 # torch>=2.0.0
 # torchaudio>=2.0.0
 # torchvision>=0.15.0
-transformers>=5.16.1
-wandb>=0.29.0
-packaging>=26.3
+transformers>=5.24.1
+wandb>=0.31.2
+packaging>=26.4
 colorlog>=6.12.0
 termcolor>=3.3.0
 mpi4py>=4.1.2
